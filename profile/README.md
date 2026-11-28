@@ -18,7 +18,7 @@ Documentation is split into four kinds. A page belongs to one kind.
 - **Reference** states facts: names, versions, and settings.
 - **Explanation** says why a choice was made.
 
-Architecture decision records sit beside those four. They record a decision and its status. Research notes, API collections, security notes, and lesson source packs stay in their own folders.
+Architecture decision records sit beside those four. They record a decision and its status. Research notes, security notes, and lesson source packs stay in their own folders. API collections are the private `.bruno` gitlink, not a folder under `docs/`.
 
 ## Folders
 
@@ -28,12 +28,6 @@ Architecture decision records sit beside those four. They record a decision and 
 - `docs/explanation` — why the Platform is shaped this way
 - `docs/adr` — decision records; number, title, and status are listed below
 - `docs/architecture` — diagram of the Platform
-- `docs/bruno` — shop API requests
-- `docs/bruno-authress` — shop Authress setup requests
-- `docs/bruno-authress-umut-colak` — atelier Authress setup requests
-- `docs/bruno-umut-colak` — atelier API requests
-- `docs/bruno-entanglement` — entanglement API requests
-- `docs/bruno-authress-entanglement` — entanglement Authress setup requests
 - `docs/migration` — notes left from earlier moves
 - `docs/research` — source notes behind decisions
 - `docs/security` — evaluations and response notes
@@ -52,9 +46,9 @@ People with access to the private Platform repository add a page there.
    node scripts/render-org-profile/render-org-profile.mjs
    ```
 
-   Conventional-commit and push this repository (`pattynologies/.github`), then conventional-commit the submodule pin at `docs/org-profile` in the Platform repository.
-5. When a top-level folder under `docs/` appears or disappears, edit the folder list above by hand, then conventional-commit and push this repository and pin the submodule the same way.
-6. Leave child titles out of this page for how-to guides, security notes, Bruno collections, research notes, and xAI collections.
+   Conventional-commit and push this repository (`pattynologies/.github`), pin that SHA in the docs gitlink, then conventional-commit the docs pin in the Platform repository. Do not pin `docs/org-profile` from the Platform repository.
+5. When a top-level folder under `docs/` appears or disappears, edit the folder list above by hand, then conventional-commit and push this repository and pin docs the same way.
+6. Leave child titles out of this page for how-to guides, security notes, research notes, and xAI collections.
 
 ## Decisions
 
@@ -119,4 +113,5 @@ People with access to the private Platform repository add a page there.
 - 0059. Each application is its own repository — Accepted
 - 0060. Fleet shares one Angular library — Accepted
 - 0061. CDK projects are gitlinks — Accepted
+- 0062. Docs, scripts, Docker, and Bruno are private gitlinks — Accepted
 <!-- adr-index:end -->
