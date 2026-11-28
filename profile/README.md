@@ -118,4 +118,5 @@ People with access to the private Platform repository add a page there.
 - 0058. The Owner removes a board from /boards — Accepted
 - 0059. Each application is its own repository — Accepted
 - 0060. Fleet shares one Angular library — Accepted
+- 0061. CDK projects are gitlinks — Accepted
 <!-- adr-index:end -->
