@@ -32,6 +32,8 @@ Architecture decision records sit beside those four. They record a decision and 
 - `docs/bruno-authress` — shop Authress setup requests
 - `docs/bruno-authress-umut-colak` — atelier Authress setup requests
 - `docs/bruno-umut-colak` — atelier API requests
+- `docs/bruno-entanglement` — entanglement API requests
+- `docs/bruno-authress-entanglement` — entanglement Authress setup requests
 - `docs/migration` — notes left from earlier moves
 - `docs/research` — source notes behind decisions
 - `docs/security` — evaluations and response notes
@@ -50,8 +52,8 @@ People with access to the private Platform repository add a page there.
    node scripts/render-org-profile/render-org-profile.mjs
    ```
 
-   Commit and push this repository (`pattynologies/.github`), then commit the submodule pin at `docs/org-profile` in the Platform repository.
-5. When a top-level folder under `docs/` appears or disappears, edit the folder list above by hand, then push this repository and pin the submodule the same way.
+   Conventional-commit and push this repository (`pattynologies/.github`), then conventional-commit the submodule pin at `docs/org-profile` in the Platform repository.
+5. When a top-level folder under `docs/` appears or disappears, edit the folder list above by hand, then conventional-commit and push this repository and pin the submodule the same way.
 6. Leave child titles out of this page for how-to guides, security notes, Bruno collections, research notes, and xAI collections.
 
 ## Decisions
@@ -64,7 +66,7 @@ People with access to the private Platform repository add a page there.
 - 0005. Rust Authress authorizer for Pattynologies admin — Accepted
 - 0006. Authress AtelierAdmin for Umut Çolak — Accepted
 - 0007. Shared BrandCdn hostname — Accepted
-- 0008. Shared Angular 22 workspace, Learn stays public — Accepted for the shared workspace. The Learn location is ADR 0022. The Teach project decision is superseded by ADR 0012
+- 0008. Shared Angular 22 workspace, Learn stays public — Superseded by ADR 0059. The Teach project decision is superseded by ADR 0012
 - 0009. Guest Authress for verzoeken and beoordelingen — Accepted
 - 0010. Echo on one t3.micro; Function URLs only for IAM machine callers — Accepted (EC2 + role-not-page). Function URL door superseded by ADR 0014
 - 0011. Learn is not in this umbrella — Superseded by ADR 0019
@@ -78,7 +80,7 @@ People with access to the private Platform repository add a page there.
 - 0019. Learn is a public gitlink on pattynologies.com — Superseded by ADR 0022
 - 0020. Angular 22 inside the alienbutnice.nl gitlink — Accepted
 - 0021. Meta match keys live on a TTL item, not the Order — Not recorded
-- 0022. Learn is a project in the Angular workspace — Accepted
+- 0022. Learn is a project in the Angular workspace — Superseded by ADR 0059
 - 0024. Learn keeps the Cname host and gains a same-origin analytics API — Accepted
 - 0025. Echo says hello once when a learner opens a classroom chat — Accepted
 - 0026. Learn classroom chat lives in one NgRx store — Accepted
@@ -86,11 +88,34 @@ People with access to the private Platform repository add a page there.
 - 0028. Angular 22 inside the thebees gitlink — Accepted
 - 0029. Angular 22 inside the Lore gitlink — Accepted
 - 0030. Angular 22 inside the Clover gitlink — Accepted
-- 0031. The Fleet host: three identities — Accepted
+- 0031. The Fleet host: three identities — Accepted. Decision 3 and the Echo project-name sentence are superseded by ADR 0039. Decision 15 is superseded by ADR 0040.
 - 0032. Angular 22 inside the Link gitlink — Accepted
 - 0033. Angular 22 inside the Sage gitlink — Accepted
-- 0034. Angular 22 inside the Nyxkin gitlink — Accepted
-- 0035. Nyxkin hall names live in DynamoDB — Accepted
-- 0036. Pattynologies code promotes by artifact version — Accepted
+- 0034. Angular 22 inside the Nyxkin gitlink — Superseded by ADR 0039. The gitlink is removed from this umbrella. The remote stays at pattynologies/nyxkin.ai.
+- 0035. Nyxkin hall names live in DynamoDB — Superseded by ADR 0039. The halls site stays on pattynologies/nyxkin.ai and is outside this umbrella's CDK.
+- 0036. Pattynologies code promotes by artifact version — Accepted (CDK deploy superseded in part by ADR 0038)
 - 0037. The organization profile maps private documentation — Accepted
+- 0038. GitHub Actions does not deploy CDK — Accepted
+- 0039. Nyxkin absorbs Echo — Accepted. Decision 5 is superseded by ADR 0040.
+- 0040. The Nyxkin host replaces the Echo stacks — Accepted
+- 0041. Echo speaks only to administrators — Accepted
+- 0042. Bees vs Data Centers is an owned Unity project — Accepted
+- 0043. Entanglement is an owned app on pattynologies.com — Accepted
+- 0044. Entanglement stores hashed editor keys per customer — Accepted
+- 0045. Entanglement digital packages reverse-charge a non-Dutch EU VAT ID — Accepted
+- 0046. An Entanglement editor key leaves the order when the buyer saves it — Accepted
+- 0047. Entanglement clean paths append index.html — Accepted
+- 0048. Gallery pictures stay off the brand CDN — Accepted
+- 0049. Public embeds show only cleared claims — Accepted
+- 0050. Entanglement seat status is the action set — Accepted
+- 0051. An Entanglement Account holds one package — Accepted
+- 0052. A free Entanglement board requires sign-in — Accepted
+- 0053. The Account holder opens boards with Google, not a pasted key — Accepted. The sentence that the board list lives on `/edit` is superseded by ADR 0054.
+- 0054. The board list is /boards — Accepted
+- 0055. An Account order returns to /boards — Accepted
+- 0056. Board-linked editor keys on Account; seats are human-only — Accepted
+- 0057. Seat invites and separate caps — Accepted
+- 0058. The Owner removes a board from /boards — Accepted
+- 0059. Each application is its own repository — Accepted
+- 0060. Fleet shares one Angular library — Accepted
 <!-- adr-index:end -->
