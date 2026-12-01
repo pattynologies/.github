@@ -114,4 +114,5 @@ People with access to the private Platform repository add a page there.
 - 0060. Fleet shares one Angular library — Accepted
 - 0061. CDK projects are gitlinks — Accepted
 - 0062. Docs, scripts, Docker, and Bruno are private gitlinks — Accepted
+- 0063. Nyxkin .NET packages follow Fleet bounded contexts — Accepted
 <!-- adr-index:end -->
