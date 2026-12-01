@@ -115,4 +115,5 @@ People with access to the private Platform repository add a page there.
 - 0061. CDK projects are gitlinks — Accepted
 - 0062. Docs, scripts, Docker, and Bruno are private gitlinks — Accepted
 - 0063. Nyxkin .NET packages follow Fleet bounded contexts — Accepted
+- 0064. Cybersecurity Mindfulness is its own StackComposition — Accepted
 <!-- adr-index:end -->
