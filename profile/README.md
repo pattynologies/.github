@@ -118,4 +118,5 @@ People with access to the private Platform repository add a page there.
 - 0064. Cybersecurity Mindfulness is its own StackComposition — Accepted
 - 0065. Echo classifies, one collection per lesson, FIFO verdict — Accepted
 - 0066. CDK sibling checkout uses CDK_GITLINK_TOKEN — Accepted
+- 0067. Fleet member CI uses FLEET_LIBRARY_TOKEN — Accepted
 <!-- adr-index:end -->
