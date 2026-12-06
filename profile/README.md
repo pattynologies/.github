@@ -122,4 +122,5 @@ People with access to the private Platform repository add a page there.
 - 0068. Mainline board stores workflow posts — Accepted
 - 0069. Production Mainline brain pauses before a GitHub write — Accepted
 - 0070. CloudFormation execution policies live outside CDKToolkit — Accepted
+- 0071. Mainline is its own Angular app — Accepted
 <!-- adr-index:end -->
