@@ -120,4 +120,5 @@ People with access to the private Platform repository add a page there.
 - 0066. CDK sibling checkout uses CDK_GITLINK_TOKEN — Accepted
 - 0067. Fleet member CI uses FLEET_LIBRARY_TOKEN — Accepted
 - 0068. Mainline board stores workflow posts — Accepted
+- 0069. Production Mainline brain pauses before a GitHub write — Accepted
 <!-- adr-index:end -->
