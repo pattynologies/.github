@@ -121,4 +121,5 @@ People with access to the private Platform repository add a page there.
 - 0067. Fleet member CI uses FLEET_LIBRARY_TOKEN — Accepted
 - 0068. Mainline board stores workflow posts — Accepted
 - 0069. Production Mainline brain pauses before a GitHub write — Accepted
+- 0070. CloudFormation execution policies live outside CDKToolkit — Accepted
 <!-- adr-index:end -->
