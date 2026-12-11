@@ -123,4 +123,6 @@ People with access to the private Platform repository add a page there.
 - 0069. Production Mainline brain pauses before a GitHub write — Accepted
 - 0070. CloudFormation execution policies live outside CDKToolkit — Accepted
 - 0071. Mainline is its own Angular app — Accepted
+- 0072. Store a capped CI failure excerpt on the run — Accepted
+- 0073. Preview Mainline reads the Development board table — Accepted
 <!-- adr-index:end -->
