@@ -87,7 +87,7 @@ People with access to the private Platform repository add a page there.
 - 0033. Angular 22 inside the Sage gitlink — Accepted
 - 0034. Angular 22 inside the Nyxkin gitlink — Superseded by ADR 0039. The gitlink is removed from this umbrella. The remote stays at pattynologies/nyxkin.ai.
 - 0035. Nyxkin hall names live in DynamoDB — Superseded by ADR 0039. The halls site stays on pattynologies/nyxkin.ai and is outside this umbrella's CDK.
-- 0036. Pattynologies code promotes by artifact version — Accepted (CDK deploy superseded in part by ADR 0038)
+- 0036. Pattynologies code promotes by artifact version — Accepted (CDK deploy superseded in part by ADR 0038; Development packaging superseded in part by ADR 0077)
 - 0037. The organization profile maps private documentation — Accepted
 - 0038. GitHub Actions does not deploy CDK — Accepted
 - 0039. Nyxkin absorbs Echo — Accepted. Decision 5 is superseded by ADR 0040.
@@ -111,7 +111,7 @@ People with access to the private Platform repository add a page there.
 - 0057. Seat invites and separate caps — Accepted
 - 0058. The Owner removes a board from /boards — Accepted
 - 0059. Each application is its own repository — Accepted
-- 0060. Fleet shares one Angular library — Accepted
+- 0060. Fleet shares one Angular library — Accepted (amended by ADR 0077)
 - 0061. CDK projects are gitlinks — Accepted
 - 0062. Docs, scripts, Docker, and Bruno are private gitlinks — Accepted
 - 0063. Nyxkin .NET packages follow Fleet bounded contexts — Accepted
@@ -128,4 +128,5 @@ People with access to the private Platform repository add a page there.
 - 0074. Mainline warns one minute before sign-out — Accepted
 - 0075. Store run start, finish, environment, and coverage — Accepted
 - 0076. CI workflows gate lint, format, tests, and coverage — Accepted
+- 0077. Gitlink versioned release — Accepted
 <!-- adr-index:end -->
