@@ -118,7 +118,7 @@ People with access to the private Platform repository add a page there.
 - 0064. Cybersecurity Mindfulness is its own StackComposition — Accepted
 - 0065. Echo classifies, one collection per lesson, FIFO verdict — Accepted
 - 0066. CDK sibling checkout uses CDK_GITLINK_TOKEN — Accepted
-- 0067. Fleet member CI uses FLEET_LIBRARY_TOKEN — Accepted
+- 0067. Fleet member CI uses FLEET_LIBRARY_TOKEN — Accepted (amended by ADR 0078)
 - 0068. Mainline board stores workflow posts — Accepted
 - 0069. Production Mainline brain pauses before a GitHub write — Accepted
 - 0070. CloudFormation execution policies live outside CDKToolkit — Accepted
@@ -129,4 +129,5 @@ People with access to the private Platform repository add a page there.
 - 0075. Store run start, finish, environment, and coverage — Accepted
 - 0076. CI workflows gate lint, format, tests, and coverage — Accepted
 - 0077. Gitlink versioned release — Accepted
+- 0078. Fleet member sites install from GitHub Packages — Accepted
 <!-- adr-index:end -->
