@@ -127,4 +127,5 @@ People with access to the private Platform repository add a page there.
 - 0073. Preview Mainline reads the Development board table — Accepted
 - 0074. Mainline warns one minute before sign-out — Accepted
 - 0075. Store run start, finish, environment, and coverage — Accepted
+- 0076. CI workflows gate lint, format, tests, and coverage — Accepted
 <!-- adr-index:end -->
