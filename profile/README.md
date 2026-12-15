@@ -131,4 +131,5 @@ People with access to the private Platform repository add a page there.
 - 0077. Gitlink versioned release — Accepted (dispatch, artifact copy, and umbrella pin superseded by ADR 0079)
 - 0078. Fleet member sites install from GitHub Packages — Accepted
 - 0079. The gitlink owns Development and Production publish — Accepted
+- 0080. Sage and Link join the Fleet host as teachers — Accepted
 <!-- adr-index:end -->
