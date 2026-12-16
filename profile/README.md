@@ -133,4 +133,5 @@ People with access to the private Platform repository add a page there.
 - 0079. The gitlink owns Development and Production publish — Accepted
 - 0080. Sage and Link join the Fleet host as teachers — Accepted
 - 0081. Mainline uses `@pattynologies/login` for Authress sessions — Accepted
+- 0082. Mainline overview pushes one board row over /ws — Accepted
 <!-- adr-index:end -->
