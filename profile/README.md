@@ -125,11 +125,12 @@ People with access to the private Platform repository add a page there.
 - 0071. Mainline is its own Angular app — Accepted
 - 0072. Store a capped CI failure excerpt on the run — Accepted
 - 0073. Preview Mainline reads the Development board table — Accepted
-- 0074. Mainline warns one minute before sign-out — Accepted
+- 0074. Mainline warns one minute before sign-out — Superseded by ADR 0081
 - 0075. Store run start, finish, environment, and coverage — Accepted
 - 0076. CI workflows gate lint, format, tests, and coverage — Accepted
 - 0077. Gitlink versioned release — Accepted (dispatch, artifact copy, and umbrella pin superseded by ADR 0079)
 - 0078. Fleet member sites install from GitHub Packages — Accepted
 - 0079. The gitlink owns Development and Production publish — Accepted
 - 0080. Sage and Link join the Fleet host as teachers — Accepted
+- 0081. Mainline uses `@pattynologies/login` for Authress sessions — Accepted
 <!-- adr-index:end -->
