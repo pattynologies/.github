@@ -132,7 +132,10 @@ People with access to the private Platform repository add a page there.
 - 0078. Fleet member sites install from GitHub Packages — Accepted
 - 0079. The gitlink owns Development and Production publish — Accepted
 - 0080. Sage and Link join the Fleet host as teachers — Accepted
-- 0083. Fleet working 👀 reaction — Accepted
 - 0081. Mainline uses `@pattynologies/login` for Authress sessions — Accepted
 - 0082. Mainline overview pushes one board row over /ws — Accepted
+- 0083. Fleet working 👀 reaction — Accepted
+- 0084. Echo ticket filing — Accepted
+- 0085. Mainline release notice and Echo embed — Accepted
+- 0086. Fleet Discord presence — Accepted
 <!-- adr-index:end -->
