@@ -138,4 +138,5 @@ People with access to the private Platform repository add a page there.
 - 0084. Echo ticket filing — Accepted
 - 0085. Mainline release notice and Echo embed — Accepted
 - 0086. Fleet Discord presence — Accepted
+- 0087. Echo Discord admin purge — Accepted
 <!-- adr-index:end -->
