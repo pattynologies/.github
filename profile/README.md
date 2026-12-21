@@ -135,9 +135,10 @@ People with access to the private Platform repository add a page there.
 - 0081. Mainline uses `@pattynologies/login` for Authress sessions — Accepted
 - 0082. Mainline overview pushes one board row over /ws — Accepted
 - 0083. Fleet working 👀 reaction — Accepted
-- 0084. Echo ticket filing — Accepted
-- 0085. Mainline release notice and Echo embed — Accepted
-- 0086. Fleet Discord presence — Accepted
-- 0087. Echo Discord admin purge — Accepted
-- 0088. Nyxkin evaluation architecture — Accepted
+- 0084. Echo ticket filing — Not recorded
+- 0085. Mainline release notice and Echo embed — Not recorded
+- 0086. Fleet Discord presence — Not recorded
+- 0087. Echo Discord admin purge — Not recorded
+- 0088. Nyxkin evaluation architecture — Not recorded
+- 0089. Cybersecurity Mindfulness CMS admin portal — Accepted
 <!-- adr-index:end -->
