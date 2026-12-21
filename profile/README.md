@@ -139,4 +139,5 @@ People with access to the private Platform repository add a page there.
 - 0085. Mainline release notice and Echo embed — Accepted
 - 0086. Fleet Discord presence — Accepted
 - 0087. Echo Discord admin purge — Accepted
+- 0088. Nyxkin evaluation architecture — Accepted
 <!-- adr-index:end -->
