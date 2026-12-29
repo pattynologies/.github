@@ -145,4 +145,5 @@ People with access to the private Platform repository add a page there.
 - 0091. Nyxkin telemetry contract, metadata only — Accepted
 - 0092. Nyxkin control and observability planes — Accepted
 - 0093. AlienButNice hosting left this umbrella — Accepted
+- 0094. New Entanglement boards are private — Accepted
 <!-- adr-index:end -->
