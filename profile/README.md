@@ -68,11 +68,11 @@ People with access to the private Platform repository add a page there.
 - 0013. DashboardFrontendStack for operator feature flags — Accepted
 - 0014. Echo IAM RestApi for Chat and retrieval — Accepted
 - 0015. DeliveryStage on Order for the operator purchase desk — Accepted
-- 0016. AlienButNice is a website on this umbrella — Accepted
+- 0016. AlienButNice is a website on this umbrella — Accepted (superseded in part by 0093)
 - 0017. Echo dials a Learn-owned bot socket — Accepted
-- 0018. alienbutnice.bot is its own website — Accepted
+- 0018. alienbutnice.bot is its own website — Accepted (superseded in part by 0093)
 - 0019. Learn is a public gitlink on pattynologies.com — Superseded by ADR 0022
-- 0020. Angular 22 inside the alienbutnice.nl gitlink — Accepted
+- 0020. Angular 22 inside the alienbutnice.nl gitlink — Accepted (superseded in part by 0093)
 - 0021. Meta match keys live on a TTL item, not the Order — Not recorded
 - 0022. Learn is a project in the Angular workspace — Superseded by ADR 0059
 - 0024. Learn keeps the Cname host and gains a same-origin analytics API — Accepted
@@ -141,4 +141,8 @@ People with access to the private Platform repository add a page there.
 - 0087. Echo Discord admin purge — Not recorded
 - 0088. Nyxkin evaluation architecture — Not recorded
 - 0089. Cybersecurity Mindfulness CMS admin portal — Accepted
+- 0090. Unify the Fleet landings into one Nyxkin app — Accepted
+- 0091. Nyxkin telemetry contract, metadata only — Accepted
+- 0092. Nyxkin control and observability planes — Accepted
+- 0093. AlienButNice hosting left this umbrella — Accepted
 <!-- adr-index:end -->
