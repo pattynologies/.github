@@ -76,7 +76,7 @@ People with access to the private Platform repository add a page there.
 - 0021. Meta match keys live on a TTL item, not the Order — Not recorded
 - 0022. Learn is a project in the Angular workspace — Superseded by ADR 0059
 - 0024. Learn keeps the Cname host and gains a same-origin analytics API — Accepted
-- 0025. Echo says hello once when a learner opens a classroom chat — Accepted
+- 0025. Echo says hello once when a learner opens a classroom chat — Accepted. Lore’s hello and the greeted mark are superseded by ADR 0095
 - 0026. Learn classroom chat lives in one NgRx store — Accepted
 - 0027. Echo Chat Lambda is a Python Echo Brain — Accepted
 - 0028. Angular 22 inside the thebees gitlink — Accepted
@@ -146,4 +146,5 @@ People with access to the private Platform repository add a page there.
 - 0092. Nyxkin control and observability planes — Accepted
 - 0093. AlienButNice hosting left this umbrella — Accepted
 - 0094. New Entanglement boards are private — Accepted
+- 0095. Learn lists teachers per classroom and does not greet — Accepted
 <!-- adr-index:end -->
